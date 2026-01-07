@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Beloved Maysoun</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Outfit:wght@300;500;700&family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="overlay"></div>
+    <main class="card glass">
+            <h1 class="title">
+                À mon âme sœur,<br>
+                <span class="arabic-text">إلى توأم روحي</span><br>
+                <span class="name">Maysoun</span>
+            </h1>
+            <p class="subtitle">
+                Tu es la mélodie de mon cœur.<br>
+                <span class="arabic-text">أنتِ لحن قلبي يا بسبوستي</span>
+            </p>
+            <button id="celebrateBtn" class="glow-on-hover">
+                Joyeux Anniversaire! 🎂 <br>
+                <span class="arabic-text">عيد ميلاد سعيد</span>
+            </button>
+            <div id="loveNote" class="love-note hidden">
+                <p>Je t'aime pour toujours! <br> <span class="arabic-text">أحبك إلى الأبد</span></p>
+                <div class="big-heart">❤️</div>
+            </div>
+        </div>
+    </main>
+
+    <section id="future" class="future-section hidden">
+        <h2>Nos Rêves / أحلامنا</h2>
+        <div class="dreams-container">
+            <div class="dream-card">
+                <div class="icon">✈️</div>
+                <h3>Voyager / السفر</h3>
+                <p>Explorer le monde, main dans la main.<br><span class="arabic-text">استكشاف العالم، يداً بيد.</span></p>
+            </div>
+            <div class="dream-card">
+                <div class="icon">🏡</div>
+                <h3>Notre Foyer / بيتنا</h3>
+                <p>Un sanctuaire d'amour et de rires.<br><span class="arabic-text">ملاذ مليء بالحب  مع ابنائنا</span></p>
+            </div>
+            <div class="dream-card">
+                <div class="icon">👵👴</div>
+                <h3>Vieillir Ensemble / نكبر سوياً</h3>
+                <p>T'aimer chaque jour davantage.<br><span class="arabic-text">أحبك أكثر مع كل يوم يمر.</span></p>
+            </div>
+        </div>
+    </section>
+
+    <section id="love-generator" class="love-generator hidden">
+        <h2>Pourquoi je t'aime / لماذا أحبك</h2>
+        <div class="generator-box">
+            <p id="loveReason">Cliquez sur le cœur... / اضغطي على القلب</p>
+            <button id="generateLoveBtn" class="heart-btn">❤️</button>
+        </div>
+    </section>
+
+    <div id="hearts-bg"></div>
+    <audio id="bgMusic" loop>
+        <!-- User can replace this with their own file -->
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
